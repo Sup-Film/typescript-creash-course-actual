@@ -1,5 +1,11 @@
 packages:
   - 'packages/*'
   - 'api'
+  - 'core'
 autoInstallPeers: true
+onlyBuiltDependencies:
+  - '@swc/core'
+  - 'esbuild'
+  - 'nx'
+  - 'unrs-resolver'
 strictPeerDependencies: false
