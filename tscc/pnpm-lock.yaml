@@ -8,9 +8,15 @@ importers:
 
   .:
     dependencies:
+      auto-bind:
+        specifier: ^4.0.0
+        version: 4.0.0
       express:
         specifier: ^4.21.2
         version: 4.21.2
+      morgan:
+        specifier: ^1.10.1
+        version: 1.10.1
       uuid:
         specifier: ^13.0.0
         version: 13.0.0
@@ -45,9 +51,15 @@ importers:
       '@swc/helpers':
         specifier: ~0.5.11
         version: 0.5.17
+      '@tscc/core':
+        specifier: workspace:*
+        version: link:core
       '@types/express':
         specifier: ^4.17.21
         version: 4.17.23
+      '@types/morgan':
+        specifier: ^1.9.10
+        version: 1.9.10
       '@types/node':
         specifier: 20.19.9
         version: 20.19.9
@@ -79,18 +91,7 @@ importers:
         specifier: ^8.40.0
         version: 8.46.1(eslint@9.37.0)(typescript@5.9.3)
 
-  api:
-    dependencies:
-      express:
-        specifier: ^4.21.2
-        version: 4.21.2
-      morgan:
-        specifier: ^1.10.1
-        version: 1.10.1
-    devDependencies:
-      '@types/morgan':
-        specifier: ^1.9.10
-        version: 1.9.10
+  api: {}
 
   core:
     dependencies:
@@ -1573,6 +1574,10 @@ packages:
 
   asynckit@0.4.0:
     resolution: {integrity: sha512-Oei9OH4tRh0YqU3GxhX79dM/mwVgvbZJaSNaRk+bshkj0S5cfHcgYakreBjrHwatXKbz+IoIdYLxrKim2MjW0Q==}
+
+  auto-bind@4.0.0:
+    resolution: {integrity: sha512-Hdw8qdNiqdJ8LqT0iK0sVzkFbzg6fhnQqqfWhBDxcHZvU75+B+ayzTy8x+k5Ix0Y92XOhOUlx74ps+bA6BeYMQ==}
+    engines: {node: '>=8'}
 
   axios@1.12.2:
     resolution: {integrity: sha512-vMJzPewAlRyOgxV2dU0Cuz2O8zzzx9VYtbJOaBgXFeLc4IV/Eg50n4LowmehOOR61S8ZMpc2K5Sa7g6A4jfkUw==}
@@ -5018,6 +5023,8 @@ snapshots:
   async@3.2.6: {}
 
   asynckit@0.4.0: {}
+
+  auto-bind@4.0.0: {}
 
   axios@1.12.2:
     dependencies:
